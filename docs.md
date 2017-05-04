@@ -2,15 +2,166 @@
 
 ### Table of Contents
 
+-   [sendTime](#sendtime)
+-   [generateToken](#generatetoken)
+-   [setUserInfo](#setuserinfo)
+-   [login](#login)
+-   [register](#register)
+-   [roleAuthorization](#roleauthorization)
+-   [save](#save)
+-   [getCharactersForUser](#getcharactersforuser)
+-   [setCharacterInto](#setcharacterinto)
+-   [getAll](#getall)
+-   [getByType](#getbytype)
+-   [comparePassword](#comparepassword)
+-   [routes](#routes)
 -   [express](#express)
+-   [Utils](#utils)
 -   [cpuAverage](#cpuaverage)
+-   [getTime](#gettime)
+-   [getTemp](#gettemp)
+
+## sendTime
+
+Description
+
+## generateToken
+
+Description
+
+**Parameters**
+
+-   `user`  
+
+Returns **any** CallExpression
+
+## setUserInfo
+
+Description
+
+**Parameters**
+
+-   `request`  
+
+Returns **any** ObjectExpression
+
+## login
+
+Description
+
+**Parameters**
+
+-   `req`  
+-   `res`  
+-   `next`  
+
+## register
+
+Description
+
+**Parameters**
+
+-   `req`  
+-   `res`  
+-   `next`  
+
+## roleAuthorization
+
+Description
+
+**Parameters**
+
+-   `roles`  
+
+Returns **any** FunctionExpression
+
+## save
+
+Description
+
+**Parameters**
+
+-   `req`  
+-   `res`  
+-   `next`  
+
+## getCharactersForUser
+
+Description
+
+**Parameters**
+
+-   `req`  
+-   `res`  
+-   `next`  
+
+## setCharacterInto
+
+Description
+
+**Parameters**
+
+-   `request`  
+
+Returns **any** ObjectExpression
+
+## getAll
+
+Description
+
+**Parameters**
+
+-   `req`  
+-   `res`  
+-   `next`  
+
+## getByType
+
+Description
+
+**Parameters**
+
+-   `req`  
+-   `res`  
+-   `next`  
+
+## comparePassword
+
+Description
+
+**Parameters**
+
+-   `passwordAttempt`  
+-   `cb`  
+
+## routes
+
+Description
+
+**Parameters**
+
+-   `app`  
 
 ## express
 
 This is a comment.
+
+## Utils
 
 ## cpuAverage
 
 cpuAverage works out average cpu usage
 
 Returns **[object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** 
+
+## getTime
+
+return the current time
+
+Returns **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** yy:mm:ss
+
+## getTemp
+
+returns the curretn cpu temp only works on linux
+
+Returns **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** temp
